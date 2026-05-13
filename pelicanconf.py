@@ -24,7 +24,7 @@ PYGMENTS_STYLE_DARK = 'native'  # Dark mode
 
 # Static files
 STATIC_PATHS = ['images']
-SITELOGO = ''
+SITELOGO = '/images/sarvatha.jpeg'
 
 # Feed generation is usually not desired when developing
 FEED_ALL_ATOM = None
